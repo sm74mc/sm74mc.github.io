@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>番木瓜漫画官网_番木瓜漫画在线阅读_番木瓜漫画免费漫画平台</title>
+<meta name="description" content="番木瓜漫画官网是番木瓜漫画在线看漫画的正版阅读平台，提供番木瓜漫画下拉式阅读、每日更新与分类筛选，漫画爱好者可在此畅读热门番木瓜漫画。">
+<meta name="keywords" content="番木瓜漫画官网,番木瓜漫画在线阅读,番木瓜漫画免费漫画平台">
+<meta name="author" content="番木瓜漫画官网">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="番木瓜漫画官网_番木瓜漫画在线阅读_番木瓜漫画免费漫画平台">
+<meta property="og:description" content="番木瓜漫画官网是番木瓜漫画在线看漫画的正版阅读平台，提供番木瓜漫画下拉式阅读、每日更新与分类筛选，漫画爱好者可在此畅读热门番木瓜漫画。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="番木瓜漫画官网">
+<link rel="canonical" href="https://www.fanmugua-comic.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-dark:#1d4a3e;
+  --brand-light:#e6f2ee;
+  --accent:#e8734a;
+  --accent-soft:#fdeee8;
+  --ink:#17211f;
+  --ink-soft:#4a5a56;
+  --line:#dfe7e4;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(23,33,31,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:1.25rem}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.55rem,4.2vw,2.5rem);font-weight:800}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem);font-weight:750}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);font-weight:700}
+p{margin:0 0 1rem}
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:.75rem;justify-content:space-between;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;flex:none;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-dark));color:#fff;font-size:1.1rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  padding:.5rem .8rem;border-radius:10px;font-size:.92rem;font-weight:600;cursor:pointer;
+}
+.nav-list{display:flex;gap:.35rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.nav-list a{padding:.45rem .72rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);transition:background .2s,color .2s}
+.nav-list a:hover{background:var(--brand-light);color:var(--brand-dark)}
+.nav-list a.is-active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eaf3f0 0%,#f6f9f8 55%,#fdf1ec 100%)}
+.hero::after{
+  content:"";position:absolute;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(47,111,94,.16),transparent 68%);
+  top:-180px;right:-140px;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.32rem .85rem;border-radius:999px;font-size:.83rem;font-weight:600;margin-bottom:1rem}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-soft);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:1px solid transparent;
+  padding:.72rem 1.3rem;border-radius:12px;font-weight:700;font-size:.97rem;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,94,.28)}
+.btn-primary:hover{background:var(--brand-dark);box-shadow:0 10px 24px rgba(29,74,62,.32)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light)}
+.hero-art{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;background:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem;text-align:center}
+.stat b{display:block;font-size:1.15rem;color:var(--brand-dark)}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+/* section head */
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.sec-head p{color:var(--ink-soft);margin:0;max-width:60ch}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:1 1 210px;min-width:190px;max-width:320px}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,111,94,.15)}
+.search-box svg{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);width:16px;height:16px;stroke:var(--ink-soft);fill:none;stroke-width:2}
+
+/* cards */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfe0da}
+.card-cover{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef4f2}
+.card-cover img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.card:hover .card-cover img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(23,33,31,.78);color:#fff;
+  font-size:.74rem;padding:.2rem .55rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.02rem;margin-bottom:.35rem}
+.card-body p{font-size:.88rem;color:var(--ink-soft);margin:0 0 .8rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--ink-soft);flex-wrap:wrap}
+.tag{background:var(--accent-soft);color:#a8421f;border-radius:6px;padding:.08rem .45rem;font-weight:600}
+.card-actions{display:flex;gap:.5rem;margin-top:.85rem}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4rem .5rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+  display:inline-flex;align-items:center;justify-content:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.mini-btn.is-liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini-btn.is-saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2.2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+.empty-tip.show{display:block}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:center}
+.about-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.feat-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.feat-list li{display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem}
+.feat-list .ic{width:26px;height:26px;flex:none;border-radius:8px;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.feat-list strong{display:block;font-size:.96rem}
+.feat-list span{font-size:.87rem;color:var(--ink-soft)}
+
+/* reading flow */
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem}
+.flow-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.1rem;position:relative;transition:transform .2s,box-shadow .2s}
+.flow-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.flow-item .num{font-size:1.6rem;font-weight:800;color:var(--brand-light);-webkit-text-stroke:1px var(--brand);line-height:1;margin-bottom:.5rem}
+.flow-item p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;display:grid;gap:.55rem;transition:border-color .2s,box-shadow .2s}
+.news-item:hover{border-color:#cfe0da;box-shadow:var(--shadow)}
+.news-item h3{margin:0;font-size:1.05rem}
+.news-meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.75rem;flex-wrap:wrap}
+.news-item p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.news-foot{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.3rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .22s;color:var(--brand);font-size:.9rem;flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;gap:1.2rem;position:relative;overflow:hidden;
+}
+.cta::after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:rgba(255,255,255,.08);right:-90px;bottom:-140px}
+.cta h2{color:#fff;position:relative;z-index:1}
+.cta p{color:rgba(255,255,255,.88);max-width:60ch;position:relative;z-index:1}
+.cta-form{display:flex;flex-wrap:wrap;gap:.7rem;position:relative;z-index:1}
+.cta-form input{
+  flex:1 1 240px;min-width:200px;padding:.72rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.7)}
+.cta-form input:focus{outline:2px solid #fff;outline-offset:2px}
+.cta-form button{background:#fff;color:var(--brand-dark);border-color:#fff}
+.cta-form button:hover{background:var(--accent-soft);color:#a8421f}
+
+/* footer */
+.site-footer{background:#15211e;color:#c8d4d0;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.96rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer p{font-size:.88rem;color:#a9bbb5;max-width:42ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93a6a0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* fixed tools */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;z-index:60;font-size:1.05rem;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,16px);background:#17211f;color:#fff;
+  padding:.68rem 1.15rem;border-radius:999px;font-size:.88rem;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  opacity:0;visibility:hidden;transition:all .28s;z-index:80;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:90;display:none}
+.modal.open{display:block}
+.modal-mask{position:absolute;inset:0;background:rgba(21,33,30,.55);backdrop-filter:blur(2px)}
+.modal-box{
+  position:relative;background:#fff;border-radius:18px;max-width:min(520px,92vw);margin:9vh auto 0;
+  padding:1.5rem 1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.24);max-height:82vh;overflow:auto;
+}
+.modal-box h3{margin-bottom:.5rem}
+.modal-box p{font-size:.93rem;color:var(--ink-soft)}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:var(--brand-light);color:var(--brand-dark);
+  width:32px;height:32px;border-radius:50%;font-size:1rem;cursor:pointer;line-height:1;
+}
+.modal-close:hover{background:var(--brand);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .about-grid{grid-template-columns:1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-list{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 1rem 1rem;flex-direction:column;gap:.2rem;box-shadow:var(--shadow);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{display:block;padding:.6rem .8rem;border-radius:10px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .modal-box{margin-top:6vh}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="番木瓜漫画官网首页">
+      <span class="logo-mark" aria-hidden="true">木</span>
+      <span>番木瓜漫画官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="mainNav">
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#featured">热门作品</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#reading">阅读指南</a></li>
+        <li><a href="#news">漫画资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>正版内容 · 每日更新 · 全端同步</p>
+        <h1>番木瓜漫画官网：随时随地畅读连载</h1>
+        <p class="lead">番木瓜漫画官网为漫画爱好者提供清晰的分类导航与稳定的在线阅读体验。无论你偏爱热血冒险、都市日常还是悬疑推理，都能在番木瓜漫画在线阅读专区找到合适的新番，并通过收藏与追更功能持续跟进最新章节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">开始浏览热门作品</a>
+          <a class="btn btn-ghost" href="#reading">查看阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>4200+</b><span>在线漫画作品</span></div>
+          <div class="stat"><b>每日 09:00</b><span>定时更新连载</span></div>
+          <div class="stat"><b>全端适配</b><span>手机平板阅读</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="番木瓜漫画官网在线书架上陈列的热门漫画封面与阅读界面" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="featured">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>番木瓜漫画在线看漫画热门榜单</h2>
+          <p>以下作品按照题材分类展示，支持标签筛选与关键词检索。番木瓜漫画官网收录的连载均标注更新周期，方便读者安排追更时间。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip is-active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="热血" type="button">热血</button>
+        <button class="chip" data-cat="都市" type="button">都市</button>
+        <button class="chip" data-cat="悬疑" type="button">悬疑</button>
+        <button class="chip" data-cat="治愈" type="button">治愈</button>
+        <button class="chip" data-cat="奇幻" type="button">奇幻</button>
+        <label class="search-box">
+          <span class="sr-only">搜索番木瓜漫画作品</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <input type="search" id="comicSearch" placeholder="搜索作品名或标签…" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="grid" id="comicGrid">
+
+        <article class="card" data-cat="热血" data-name="赤焰行者 热血 冒险">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1635322966219-b75ed372eb01?auto=format&fit=crop&w=640&q=70" alt="番木瓜漫画官网连载《赤焰行者》热血冒险章节封面" loading="lazy">
+            <span class="badge">连更中</span>
+          </div>
+          <div class="card-body">
+            <h3>赤焰行者</h3>
+            <p>少年在火山裂谷中觉醒火焰纹路，一路穿越荒原城邦，寻找失落的契约石碑。</p>
+            <div class="card-meta"><span class="tag">热血</span><span>第 168 话</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="1284">♨ 喜欢 <b>1284</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-name="橙巷晚风 都市 日常">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="番木瓜漫画在线阅读《橙巷晚风》都市日常篇章封面" loading="lazy">
+            <span class="badge">周更</span>
+          </div>
+          <div class="card-body">
+            <h3>橙巷晚风</h3>
+            <p>旧城街角的烘焙店与刚搬来的插画师，两个人用一杯晚风咖啡把生活慢慢煮热。</p>
+            <div class="card-meta"><span class="tag">都市</span><span>第 74 话</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="962">♨ 喜欢 <b>962</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-name="白雾目击录 悬疑 推理">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=640&q=70" alt="番木瓜漫画官网悬疑推理连载《白雾目击录》雾夜场景封面" loading="lazy">
+            <span class="badge">连载</span>
+          </div>
+          <div class="card-body">
+            <h3>白雾目击录</h3>
+            <p>浓雾封港的第七天，一名兼职记录员发现所有目击证词都指向同一本缺失的登记簿。</p>
+            <div class="card-meta"><span class="tag">悬疑</span><span>第 51 话</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="1536">♨ 喜欢 <b>1536</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈" data-name="青木瓜小屋 治愈 生活">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=70" alt="番木瓜漫画在线阅读《青木瓜小屋》治愈系森林木屋封面" loading="lazy">
+            <span class="badge">已完结</span>
+          </div>
+          <div class="card-body">
+            <h3>青木瓜小屋</h3>
+            <p>山林深处的手作工坊，每天只做三件小事：浇水、修窗、给过路的人留一盏灯。</p>
+            <div class="card-meta"><span class="tag">治愈</span><span>共 96 话</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="741">♨ 喜欢 <b>741</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="奇幻" data-name="星屿摆渡人 奇幻 幻想">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=640&q=70" alt="番木瓜漫画官网奇幻连载《星屿摆渡人》星空岛屿封面" loading="lazy">
+            <span class="badge">连更中</span>
+          </div>
+          <div class="card-body">
+            <h3>星屿摆渡人</h3>
+            <p>漂浮群岛之间有一艘只在午夜启航的渡船，船票需要用一段尚未发生的记忆交换。</p>
+            <div class="card-meta"><span class="tag">奇幻</span><span>第 132 话</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="1109">♨ 喜欢 <b>1109</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="热血" data-name="铁轨之上 热血 竞技">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?auto=format&fit=crop&w=640&q=70" alt="番木瓜漫画在线阅读《铁轨之上》竞技热血列车封面" loading="lazy">
+            <span class="badge">新番</span>
+          </div>
+          <div class="card-body">
+            <h3>铁轨之上</h3>
+            <p>一支非职业竞速队在雨天赛道重新集结，用旧零件拼出属于自己的冠军列车。</p>
+            <div class="card-meta"><span class="tag">热血</span><span>第 28 话</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="688">♨ 喜欢 <b>688</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-name="凌晨三点便利店 都市 群像">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=640&q=70" alt="番木瓜漫画官网都市群像《凌晨三点便利店》夜景封面" loading="lazy">
+            <span class="badge">周更</span>
+          </div>
+          <div class="card-body">
+            <h3>凌晨三点便利店</h3>
+            <p>夜班店员记录下每一位深夜客人的故事，收银台上的便签纸逐渐拼出一整条街的人生。</p>
+            <div class="card-meta"><span class="tag">都市</span><span>第 63 话</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="845">♨ 喜欢 <b>845</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-name="回声档案室 悬疑 惊悚">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=640&q=70" alt="番木瓜漫画在线阅读《回声档案室》悬疑档案卷宗封面" loading="lazy">
+            <span class="badge">连载</span>
+          </div>
+          <div class="card-body">
+            <h3>回声档案室</h3>
+            <p>一间只收录无人认领录音的档案室，第七号磁带里反复出现同一个未登记的姓名。</p>
+            <div class="card-meta"><span class="tag">悬疑</span><span>第 44 话</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="1027">♨ 喜欢 <b>1027</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，试试更换标签或缩短关键词。</p>
+    </div>
+  </section>
+
+  <section id="about" style="background:#fff">
+    <div class="wrap about-grid">
+      <div>
+        <h2>关于番木瓜漫画官网</h2>
+        <p>番木瓜漫画官网是一个专注连载阅读的漫画内容平台。我们把作品按题材、更新周期与读者口碑重新梳理，让第一次来到番木瓜漫画在线阅读专区的人也能在三步之内找到想看的漫画。页面采用流式布局与弹性图片方案，手机、平板、桌面端都能获得一致的阅读节奏。</p>
+        <p>平台的内容团队每天在固定时间巡检更新队列，确保新话上线后封面、简介、章节列表同步刷新。对于长篇连载，我们保留完整的章节索引与阅读进度提示，避免读者在追更过程中迷失在数百话的目录里。许多读者反馈，使用番木瓜漫画免费漫画平台的收藏夹功能后，管理十余部同时在追的作品变得轻松很多。</p>
+        <ul class="feat-list">
+          <li><span class="ic" aria-hidden="true">1</span><span><strong>清晰分类与标签体系</strong><span>热血、都市、悬疑、治愈、奇幻五大主类，辅以更新状态与话数信息，筛选结果即时呈现。</span></span></li>
+          <li><span class="ic" aria-hidden="true">2</span><span><strong>下拉式阅读体验</strong><span>番木瓜漫画下拉式阅读模式让长条漫的节奏更自然，避免频繁翻页打断情节沉浸。</span></span></li>
+          <li><span class="ic" aria-hidden="true">3</span><span><strong>多端一致的阅读进度</strong><span>登录后阅读记录与收藏状态自动同步，通勤路上看到的位置回家还能接着读。</span></span></li>
+          <li><span class="ic" aria-hidden="true">4</span><span><strong>内容归档与版权说明</strong><span>每部作品标注作者署名、连载状态与更新频次，为创作者提供稳定可见的展示窗口。</span></span></li>
+        </ul>
+      </div>
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" width="800" height="560" alt="番木瓜漫画官网编辑部书架上摆放的漫画原稿与阅读设备" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="reading">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>番木瓜漫画在线阅读指南</h2>
+          <p>从发现作品到追更打卡，四个步骤帮助新读者快速熟悉番木瓜漫画官网的阅读流程。</p>
+        </div>
+      </div>
+      <div class="flow">
+        <div class="flow-item">
+          <div class="num">01</div>
+          <h3>按标签寻找作品</h3>
+          <p>点击顶部筛选标签，或在搜索框输入作品名与关键词，列表会即时过滤出符合条件的漫画。标签筛选支持多类切换，适合不知道看什么时随手探索。</p>
+        </div>
+        <div class="flow-item">
+          <div class="num">02</div>
+          <h3>登录并开启追更</h3>
+          <p>注册账号后可点击卡片上的收藏按钮，作品会进入个人追更列表。番木瓜漫画在线阅读专区会在新话上线时按收藏顺序给出更新提醒。</p>
+        </div>
+        <div class="flow-item">
+          <div class="num">03</div>
+          <h3>选择舒适阅读模式</h3>
+          <p>系统默认启用番木瓜漫画下拉式阅读，也可切换单页翻页模式。亮度、翻页方向与图片清晰度均可按设备性能调整，弱网环境自动降低预加载量。</p>
+        </div>
+        <div class="flow-item">
+          <div class="num">04</div>
+          <h3>参与互动与反馈</h3>
+          <p>喜欢的作品可以点击喜欢按钮，数字会实时累计。阅读中遇到章节缺失或图片异常，可通过页脚反馈入口提交，客服团队会在工作日内核对处理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>番木瓜漫画资讯与更新动态</h2>
+          <p>平台公告、新番上线与读者活动信息，帮助漫画爱好者第一时间了解番木瓜漫画官网的近期变化。</p>
+        </div>
+      </div>
+      <div class="news-list">
+
+        <article class="news-item">
+          <div class="news-meta"><span>2026年11月28日</span><span>平台公告</span></div>
+          <h3>《白雾目击录》第二阶段剧情开启，章节索引重新整理</h3>
+          <p>连载进入推理主线后，编辑部对《白雾目击录》的章节列表进行了分组整理，读者可按案件编号快速跳转。番木瓜漫画在线阅读专区同步补全了人物关系简介，帮助新读者在开篇阶段理清线索。</p>
+          <div class="news-foot">
+            <button class="mini-btn copy-btn" type="button" style="max-width:110px">复制链接</button>
+            <button class="mini-btn like-btn" type="button" data-count="186">♨ 喜欢 <b>186</b></button>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-meta"><span>2026年11月19日</span><span>新番上线</span></div>
+          <h3>《铁轨之上》正式加入番木瓜漫画官网热血竞技分类</h3>
+          <p>这部以雨中竞速为主题的新番在上线首周便进入热门榜单。作品采用双线叙事，一条线索在赛道，一条线索在维修车间。番木瓜漫画官网为该作提供完整的车队设定资料页，方便读者查阅读者讨论中提到的专业术语。</p>
+          <div class="news-foot">
+            <button class="mini-btn copy-btn" type="button" style="max-width:110px">复制链接</button>
+            <button class="mini-btn like-btn" type="button" data-count="243">♨ 喜欢 <b>243</b></button>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-meta"><span>2026年11月10日</span><span>读者活动</span></div>
+          <h3>冬季追更打卡活动上线，收藏夹新增阅读进度标签</h3>
+          <p>活动期间，读者在收藏夹中为作品添加追更标记，即可在个人页面查看连续阅读天数。番木瓜漫画免费漫画平台的收藏夹同时支持按更新状态排序，已完结与连载中作品分区显示，减少查找成本。</p>
+          <div class="news-foot">
+            <button class="mini-btn copy-btn" type="button" style="max-width:110px">复制链接</button>
+            <button class="mini-btn like-btn" type="button" data-count="152">♨ 喜欢 <b>152</b></button>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-meta"><span>2026年10月30日</span><span>体验优化</span></div>
+          <h3>移动端阅读页性能优化，弱网环境加载更平稳</h3>
+          <p>本轮更新重点改善移动端长条漫的图片加载策略，按视口位置分批解码，减少首屏等待时间。番木瓜漫画在线阅读专区在低带宽场景下会优先保证当前画面清晰度，后续章节改为渐进加载。</p>
+          <div class="news-foot">
+            <button class="mini-btn copy-btn" type="button" style="max-width:110px">复制链接</button>
+            <button class="mini-btn like-btn" type="button" data-count="118">♨ 喜欢 <b>118</b></button>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-meta"><span>2026年10月18日</span><span>作品动态</span></div>
+          <h3>《青木瓜小屋》完结纪念，全 96 话开放回看</h3>
+          <p>这部治愈系生活漫在上周迎来最终话。编辑部在番木瓜漫画官网整理了一份分卷导读，按季节划分阅读顺序，新读者可以从任意一卷进入，也可以按时间线完整回味整段山居生活。</p>
+          <div class="news-foot">
+            <button class="mini-btn copy-btn" type="button" style="max-width:110px">复制链接</button>
+            <button class="mini-btn like-btn" type="button" data-count="205">♨ 喜欢 <b>205</b></button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>番木瓜漫画官网常见问题</h2>
+          <p>关于账号、阅读、更新与内容反馈的高频问题汇总，点击标题即可展开查看说明。</p>
+        </div>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">番木瓜漫画官网需要注册才能看漫画吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>基础浏览与多数章节无需登录即可阅读。注册账号主要用于同步收藏夹、阅读进度与更新提醒，如果你的追更作品超过五部，建议登录后管理，避免在不同设备之间重复查找章节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">番木瓜漫画在线阅读支持哪些设备与浏览器？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页面基于响应式布局开发，适配手机、平板与桌面端主流浏览器。移动端建议使用竖屏阅读下拉模式，横屏切换为双页效果更佳；桌面端可放大窗口获得更宽的图片展示区域。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品更新频率在哪里查看？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>每张作品卡片右上角标注了连载状态与更新周期，例如“周更”“连更中”。进入作品详情后还能看到最近三次更新的时间记录，方便判断追更节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现章节图片显示异常怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>先尝试刷新当前章节或切换清晰度设置。若问题持续，可记录作品名与章节号，通过页脚的联系邮箱反馈，内容团队会在核对后重新上传资源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向番木瓜漫画官网投稿或推荐作品？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>本站面向原创作者开放投稿通道，提交作品简介、更新计划与样章即可进入初审。读者推荐可在资讯区下方留言，编辑部会定期整理推荐名单并评估收录可行性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" style="background:#fff">
+    <div class="wrap">
+      <div class="cta">
+        <h2>订阅番木瓜漫画更新提醒</h2>
+        <p>留下邮箱地址，新番上线与追更作品更新时，我们会发送一封简短的汇总邮件。你可以随时退订，邮箱仅用于更新提醒，不会用于其他用途。</p>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label class="sr-only" for="joinEmail">邮箱地址</label>
+          <input type="email" id="joinEmail" placeholder="请输入常用邮箱" required>
+          <button class="btn" type="submit">订阅更新</button>
+        </form>
+        <p style="font-size:.84rem;margin:0;position:relative;z-index:1;color:rgba(255,255,255,.78)">已有 8.6 万名漫画读者通过邮件追踪番木瓜漫画连载进度。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>番木瓜漫画官网</h4>
+        <p>专注连载阅读的漫画内容平台，提供分类清晰的番木瓜漫画在线阅读体验与稳定的更新提醒服务。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#featured">热门作品</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#reading">阅读指南</a></li>
+          <li><a href="#news">漫画资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#featured">作品检索</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系渠道</h4>
+        <ul>
+          <li>邮箱：hello@fanmugua-comic.example</li>
+          <li>工作时间：周一至周五 09:00–18:00</li>
+          <li>内容反馈：欢迎通过页脚邮箱提交</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 番木瓜漫画官网 保留所有权利</span>
+      <span>番木瓜漫画免费漫画平台 · 漫画爱好者阅读社区</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-mask" data-close="1"></div>
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close="1" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"番木瓜漫画官网",
+  "url":"https://www.fanmugua-comic.example/",
+  "description":"番木瓜漫画官网是番木瓜漫画在线看漫画的正版阅读平台，提供番木瓜漫画下拉式阅读、每日更新与分类筛选。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.fanmugua-comic.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"番木瓜漫画官网",
+    "url":"https://www.fanmugua-comic.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  modal.addEventListener('click', function(e){
+    if(e.target.getAttribute('data-close') === '1') closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('comicGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('comicSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var matchCat = (currentCat === 'all') || (cat === currentCat);
+      var matchKw = !kw || name.indexOf(kw) > -1 || (card.querySelector('h3').textContent.toLowerCase().indexOf(kw) > -1);
+      if(matchCat && matchKw){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('is-liked');
+      var count = base + (liked ? 1 : 0);
+      if(numEl){ numEl.textContent = count; }
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已加入喜欢，感谢支持' : '已取消喜欢');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到追更列表' : '已从收藏移除');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0] + '#news';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('资讯链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = joinEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      openModal('邮箱格式不正确', '请输入有效的邮箱地址，例如 reader@example.com，我们会用它发送番木瓜漫画更新提醒。');
+      joinEmail.focus();
+      return;
+    }
+    openModal('订阅成功', '感谢订阅！后续番木瓜漫画连载有新话上线时，我们会向 ' + val + ' 发送一封简短汇总邮件。');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('is-active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+})();
+</script>
+</body>
+</html>
